@@ -24,7 +24,7 @@ Checked on 2026-12-29 against `diego3g/craft` 0.8.0 and `emilkowalski/skills` 2.
 | `craft-states` | Before drawing | An approved list of states | `break-ui`, which tests that list |
 | `craft-explore` | Open direction | Three directions and a recommendation | `prototype` |
 | `craft-system` | A token or component | Foundations, states matrix, audit | `pick-ui-library` |
-| `craft-sync` | Code and Pencil differ | A guide in Pencil, or a diff in code | `craft-system` |
+| `craft-sync` | Code and design tool differ | A guide in the design tool, or a diff in code | `craft-system` |
 | `craft-critique` | A finished or odd-looking screen | Problems ranked by impact | `improve-animations review` |
 
 ## Emil
@@ -63,13 +63,13 @@ Checked on 2026-12-29 against `diego3g/craft` 0.8.0 and `emilkowalski/skills` 2.
 
 | You say | Goes to |
 |---|---|
-| "Create the coupons screen" | `craft` |
-| "The admin and the menu look like different apps" | `craft-system` |
-| "This checkout feels off" | `craft-critique` |
-| "Make the cart open from the bottom and close by dragging" | `gestures` |
+| "Create the settings screen" | `craft` |
+| "These two screens look like different apps" | `craft-system` |
+| "This page feels off" | `craft-critique` |
+| "Make the filters open from the bottom and close by dragging" | `gestures` |
 | "The button moved right as I clicked" | `fix-layout-shift` |
 | "Fine in Chrome, wrong on the iPhone" | `mobile-native` |
-| "What if the product name is huge?" | `break-ui` |
+| "What if the name is huge?" | `break-ui` |
 | "Too much is moving" | `improve-animations remove` |
 | "Modal or page? I want to try both" | you type `/prototype` |
 

@@ -15,7 +15,7 @@ const ROUTER = /(^|:)ui-router$/;
 
 const HEX = '#(?:[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{3,4})(?![\\w-])';
 const CSS_HEX = new RegExp(`(?<![\\w&/-])${HEX}`, 'gi');
-// Outside CSS, "Order #4821" is not a colour: require a quote, bracket or border context before the #.
+// Outside CSS, "Ticket #4821" is not a colour: require a quote, bracket or border context before the #.
 const MARKUP_HEX = new RegExp(`(?<=["'\`[(,]|(?:px|solid|dashed)\\s|color:\\s?)${HEX}`, 'gi');
 const COLOR_FN = /\b(?:rgba?|hsla?|oklch|oklab)\(\s*[\d.][^)]*\)?/gi;
 

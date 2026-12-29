@@ -91,7 +91,7 @@ When the route changed design or code, confirm each item, or name the ones left 
 | Which states are missing; is it ready for dev | `craft-states` |
 | Options, "I don't like it", rethink | `craft-explore` |
 | A token, guideline or component; standardise; audit | `craft-system` |
-| Move the design system between code and Pencil | `craft-sync` |
+| Move the design system between code and the design tool | `craft-sync` |
 | Review, "what's wrong with it" | `craft-critique` in review mode: the report is the deliverable |
 | Improve, fix the look, "feels off" | `craft-critique` in refine mode: list, fix what it listed, render again |
 
@@ -141,7 +141,7 @@ A missing value or piece enters through `craft-system` before any code uses it, 
 The Skill tool refuses `prototype`, `learn-taste`, `pick-ui-library` and `ask-emil`, because they set `disable-model-invocation`.
 
 - `pick-ui-library`: read `../pick-ui-library/SKILL.md` and follow it, as Emil's other skills do.
-- `prototype` and `learn-taste`: end the turn with the command ready to type, such as `/prototype cart as a drawer or as its own page`.
+- `prototype` and `learn-taste`: end the turn with the command ready to type, such as `/prototype filters as a drawer or as their own page`.
 
 ## Authority
 
