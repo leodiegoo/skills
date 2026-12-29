@@ -73,8 +73,8 @@ When the route changed design or code, confirm each item, or name the ones left 
 |---|---|
 | **new screen** | `craft` → code → `emil-design-eng` (or `choreograph` / `gestures`) → `break-ui` → `fix-layout-shift` → `mobile-native` if it runs on phones → `improve-animations review` |
 | **new component** | `craft-system` → `pick-ui-library` if it needs a base → `emil-design-eng` (or `gestures` when a finger drives it) → `break-ui` |
-| **screen change** | `craft-states` for the touched states → code with system pieces → `craft-critique` in self-check mode → `break-ui` if content changed → `fix-layout-shift` if something appears or disappears |
-| **motion** | `pick-ui-library` if it needs a base → `gestures`, `choreograph` or `emil-design-eng` → `mobile-native` if it is touch → `improve-animations review` |
+| **screen change** | `craft-states` for the touched states → `craft-system` if the system lacks a value or piece → code with system pieces → `craft-critique` in self-check mode → `break-ui` if content changed → `fix-layout-shift` if something appears or disappears |
+| **motion** | `craft-system` if the system lacks the piece → `pick-ui-library` if it needs a base → `gestures`, `choreograph` or `emil-design-eng` → `mobile-native` if it is touch → `improve-animations review` |
 | **ship** | `break-ui` → `fix-layout-shift` → `mobile-native` if it runs on phones → `improve-animations review` → `emil-design-eng` |
 | **motion cleanup** | `improve-animations`: `remove` → `audit` → `find` → `interrupt` → `performance` |
 | **design system** | `craft-setup` → `craft-system`; when the code already has a system, `craft-setup` → `craft-sync` (import) |
@@ -132,7 +132,7 @@ Read `DESIGN.md` and the tokens before writing when the request touches:
 - **a state:** empty, hover, focus, disabled, loading, selected
 - **a comparison:** "standard", "consistent", "like the other screen"
 
-On a route, a missing value or piece enters through `craft-system`, and design and code move together through `craft-sync`. Literal colours (hex, `rgb()`, `bg-[#…]`) live in the token file; screens use the token.
+A missing value or piece enters through `craft-system` before any code uses it, on every route and single skill. Design and code move together through `craft-sync`. Literal colours (hex, `rgb()`, `bg-[#…]`) live in the token file; screens use the token.
 
 ## Skills only the person can start
 
