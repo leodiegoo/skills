@@ -2,7 +2,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Edit|Write|mcp__pencil__execute",
+        "matcher": "^(Edit|Write|mcp__open-pencil__.+|mcp__pencil__execute)$",
         "hooks": [
           { "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/.claude/skills/ui-router/hook/ui-guard.mjs"], "timeout": 10 }
         ]

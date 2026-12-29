@@ -150,5 +150,5 @@ The person's decision → `DESIGN.md`, tokens and guide → Craft on the still i
 ## Read when
 
 - **Craft and Emil ask for opposite things** (press, shadows, reduced motion, options, `learn-taste` writing to `DESIGN.md`): [references/tie-breaks.md](references/tie-breaks.md).
-- **The route draws or syncs in Pencil**: [references/pencil.md](references/pencil.md).
+- **A Craft skill is about to draw in, read or sync the design tool**: [references/openpencil.md](references/openpencil.md), the adapter for the default tool, OpenPencil.
 - **A skill in the route is not installed**: [references/install.md](references/install.md).

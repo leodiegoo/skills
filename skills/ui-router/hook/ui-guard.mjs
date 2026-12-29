@@ -10,7 +10,9 @@ import path from 'node:path';
 const UI_FILE = /\.(tsx|jsx|vue|svelte|astro|css|scss|sass|less|html)$/i;
 const IGNORE = /(^|\/)(node_modules|dist|build|\.next|coverage)\/|\.(test|spec|stories)\.[jt]sx?$/i;
 const TOKEN_FILE = /(token|theme|variables|globals?\.(css|scss)|tailwind\.config|\/app\.css$)/i;
-const CANVAS_TOOL = 'mcp__pencil__execute';
+// Tools that change a drawing. Reading, exporting and opening a document stay free.
+const CANVAS_TOOL =
+  /^mcp__(?:open-pencil__(?:render|replace_node|update_node|batch_update|apply_patch|eval|clone_nodes|delete_\w+|convert_to_components|combine_as_variants|create_(?!document$)\w+|insert_\w+|import_\w+|bind_variable|set_(?!selection$|viewport$)\w+)|pencil__execute)$/;
 const ROUTER = /(^|:)ui-router$/;
 
 const HEX = '#(?:[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{3,4})(?![\\w-])';
@@ -58,7 +60,7 @@ function main() {
   }
 
   const file = (args.file_path ?? '').replaceAll('\\', '/');
-  const isUi = tool === CANVAS_TOOL || (UI_FILE.test(file) && !IGNORE.test(file));
+  const isUi = CANVAS_TOOL.test(tool) || (UI_FILE.test(file) && !IGNORE.test(file));
   if (!isUi) return;
 
   if (event === 'PreToolUse') {
