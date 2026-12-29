@@ -20,12 +20,14 @@ Take the first row that matches. When torn between an exact edit and a later row
 | **Exact edit**: the person gave the value, the text or the size | Make it, finish. A new colour goes in as a token. A shared piece changes where it is defined; if that reaches screens the person didn't mention, list them and ask first. Warn if contrast breaks |
 | New motion or a new gesture for something that exists | Route: **motion** |
 | A new screen or flow, or a whole new structure for one | Route: **new screen** |
-| A reusable piece the system lacks | Route: **new component** |
+| A reusable piece asked for on its own, outside any one screen | Route: **new component** |
 | A field, section, element or behaviour added to a screen that exists | Route: **screen change** |
 | Getting something ready to ship | Route: **ship** |
 | Motion feels wrong across the whole app | Route: **motion cleanup** |
 | Setting up a design system | Route: **design system** |
 | Anything else, including one animation that stutters or jumps | The matching row under [Single skills](#single-skills) |
+
+A reported defect ("the drawer stutters") is a request to fix it, so pass that on to the skill; deliver only a report when the person asks for one.
 
 A mixed request (endpoint plus screen) gets normal backend work, and a route for the visual part only.
 
@@ -108,7 +110,7 @@ When the route changed design or code, confirm each item, or name the ones left 
 |---|---|
 | One animation, hover or press, or the finish of one piece | `emil-design-eng` |
 | Several elements move on one event; an item enters or leaves and the list adjusts | `choreograph` |
-| A finger drives it: drag, swipe, hold, bottom sheet | `gestures` |
+| A finger drives it: build a drag, swipe, hold or bottom sheet, or fix one that doesn't follow the finger | `gestures` |
 | Apple-style springs, materials and depth | `apple-design` |
 | Toasts, with Sonner in `package.json` | `ask-sonner` |
 | React Native or Expo | `animate-expo` |
@@ -120,7 +122,7 @@ When the route changed design or code, confirm each item, or name the ones left 
 | Huge names, empty lists, big numbers, missing fields | `break-ui` |
 | Content jumps on load or on click | `fix-layout-shift` |
 | Right in Chrome, wrong on the phone | `mobile-native` |
-| Motion that already exists | `improve-animations`: `review` (a diff, component or page), `audit` (whole app), `find` (what's missing), `remove` (too much), `interrupt` (jumps on fast clicks), `performance` (drops frames) |
+| Motion that already exists | `improve-animations`: `review` (a diff, component or page), `audit` (whole app), `find` (what's missing), `remove` (too much), `interrupt` (jumps on fast clicks), `performance` (stutters or drops frames, drags included) |
 | End of a session where the person corrected the design | `learn-taste` |
 
 ## Design system
